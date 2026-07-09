@@ -12,12 +12,12 @@ else:
     print("File not found")
     readme_content = """# Facebook Ads & Student Feedback Analytics Dashboard
 
-## 📊 Project Overview
+## Project Overview
 An interactive, data-driven **Power BI Dashboard** designed to analyze, optimize, and visualize digital marketing performance (Facebook Ad Campaigns) alongside student enrollment and course feedback datasets. This project transforms fragmented marketing metrics and qualitative feedback into actionable operational insights, helping stakeholders maximize advertising ROI and improve course content quality.
 
 ---
 
-## 🚀 Key Features & Highlights
+##  Key Features & Highlights
 - **Comprehensive Campaign Tracking:** Monitored key digital marketing indicators including Click-Through Rate (CTR), Cost Per Click (CPC), Cost Per Mille (CPM), and overall Conversion Rates.
 - **Feedback & Sentiment Analysis:** Aggregated student satisfaction scores and survey responses to identify performance bottlenecks across various courses.
 - **Proprietary "Success Score" Metric:** Developed a comprehensive, composite DAX measure that weights both marketing efficiency (conversions) and post-enrollment satisfaction (feedback score) to grade campaign quality.
@@ -25,7 +25,7 @@ An interactive, data-driven **Power BI Dashboard** designed to analyze, optimize
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 * **BI Platform:** Power BI Desktop
 * **Data Transformation:** Power Query (M Formula Language)
 * **Analytical Calculations:** DAX (Data Analysis Expressions)
@@ -33,7 +33,7 @@ An interactive, data-driven **Power BI Dashboard** designed to analyze, optimize
 
 ---
 
-## 📐 Data Modeling & Architecture
+## Data Modeling & Architecture
 The dashboard relies on a clean **Star Schema** designed for optimal performance and filter propagation:
 - **Fact Tables:**
   - `Fact_Facebook_Ads`: Core campaign performance metrics (Impressions, Clicks, Spend, Conversions).
@@ -57,12 +57,12 @@ Column Splitting & Extraction: Extracted target audience regions and platform ty
 
 Data Filtering: Excised test or corrupted internal campaign entries to maintain historical accuracy.
 
-📋 Dashboard Pages & Layout
+ Dashboard Pages & Layout
 Executive Summary Dashboard: High-level KPIs showcasing Total Spend, Total Enrollments, Overall CAC, and average Student Satisfaction via visual cards, gauge charts, and historical trend lines.
 
 Campaign Deep-Dive: Interactive matrix tables and scatter plots contrasting Campaign Budget vs. Actual Conversions, allowing stakeholders to identify high-performing ad sets instantly.
 Feedback Analytics: Slicers grouped by course type, highlighting negative/positive feedback distributions using grouped bar charts and sentiment filters
 
-## 🧪 Advanced DAX Measures (Examples)
+## Advanced DAX Measures (Examples)
 
 ### 1. Composite Success Score
